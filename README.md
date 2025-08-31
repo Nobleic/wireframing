@@ -38,20 +38,20 @@ Outlines interactive elements such as buttons, forms, and links.
 - Used later in the process for usability testing and stakeholder presentations.
 
 **The type of wireframe used here is:**  
-> **Low-Fidelity Wireframe** – because it prioritizes structure, content arrangement, and navigation without focusing on final visual design.
+**Low-Fidelity Wireframe** – because it prioritizes structure, content arrangement, and navigation without focusing on final visual design.
 
 ---
 
 ## Popular Wireframing Tools
 Several tools are available for creating wireframes, but some of the most popular include:
 
-Balsamiq
+#### Balsamiq
 
-Adobe XD
+#### Adobe XD
 
-Sketch
+#### Sketch
 
-Figma (recommended)
+#### Figma (recommended)
 
 ### Figma
 Figma is a collaborative design tool widely used for creating wireframes and prototypes.  
